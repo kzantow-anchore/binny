@@ -3,7 +3,7 @@
 TOOLS_ROOT="$HOME/tools"
 mkdir -p "$TOOLS_ROOT"
 
-for name in gh docker oras; do
+for name in gh docker ; do
     echo "binny run '$name' \"\$@\"" > "$TOOLS_ROOT/$name"
     chmod +x "$TOOLS_ROOT/$name"
 done

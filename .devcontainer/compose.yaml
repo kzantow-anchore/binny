@@ -12,6 +12,7 @@ services:
       - SYS_PTRACE
     ports:
       - 4000:4000 # for golang debugging
+      - 10101:10101 # for diffx review
     environment:
       BINNY_ROOT: /home/dev/.tool
       BINNY_HOST: host.docker.internal
